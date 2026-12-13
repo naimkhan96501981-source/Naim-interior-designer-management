@@ -1,0 +1,6 @@
+{
+  "name": "Naim Interior Pro",
+  "description": "Luxury Interior Designer, Carpenter, and Contractor business management app with live worker attendance, face verification, GPS check-in/out, project sites, quotations, inventory, and financial tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
